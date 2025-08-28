@@ -4,7 +4,7 @@
 
 - 👨🏽‍💻 [Dario Bosque](https://drive.google.com/drive/folders/1OGg9wz1ktMCMYeTE7LJhUDzIq_CgPJxM?usp=sharing)
 
-- 👨🏽‍💻 [Eric Heredia]](https://docs.google.com/document/d/1Wl8UgEey0BUzCYplClskDWzmWRdac3T2nTB4zWC-fKY/edit?usp=sharing)
+- 👨🏽‍💻 [Eric Heredia](https://docs.google.com/document/d/1Wl8UgEey0BUzCYplClskDWzmWRdac3T2nTB4zWC-fKY/edit?usp=sharing)
 
 - 👨🏽‍💻 [Maximino Moyano]()
 
