@@ -59,7 +59,7 @@ Ahora MySQL de XAMPP correrá en **3307** y no interferirá con la instalación 
    - Nombre: **wordpress_db**
    - Codificación: **utf8_general_ci**  
 
-![phpMyAdmin crear base](https://wpmudev.com/blog/wp-content/uploads/2019/03/phpMyAdmin_Create_Database.png)
+![phpMyAdmin crear base](https://jetpack.com/wp-content/uploads/2023/10/image-147.png)
 
 ---
 
@@ -84,7 +84,7 @@ Ahora MySQL de XAMPP correrá en **3307** y no interferirá con la instalación 
      - **Password**: *(vacío si no configuraste contraseña en phpMyAdmin)*  
      - **Database Host**: `127.0.0.1:3307` (si cambiaste el puerto)  
 
-   ![Instalador WP](https://cdn.wedevs.com/uploads/2019/03/WordPress-on-localhost-3.png)
+   ![Instalador WP](https://jetpack.com/wp-content/uploads/2023/10/image-170.png)
 
 ---
 
