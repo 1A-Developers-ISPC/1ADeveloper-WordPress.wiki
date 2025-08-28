@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/blob/feature/creacion-readme/logo-1A-Dev/logo-color-1A-Dev.png">
+<img src="https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/blob/feature/creacion-readme/logo-1A-Dev/logo-color-1A-Dev.png" width="200px" height="200px">
 </div> <br>
 
 <h1 align="center"> Bienvenidos a la web de 1ADevelopers </h1>
