@@ -11,7 +11,7 @@ Somos una Startup que ofrece servicios de diseño web para todo tipo de emprendi
 * Explicación de la estructura del sitio
 
 [Instalación y Uso](https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/wiki/Instrucciones-de-Instalaci%C3%B3n-y-Uso.)
-* Instrucciones para su instalación y su uso
+* Instrucciones en paso para su instalación y su uso
 
 [Registro Individual](https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/wiki/Registro-Individual-de-Instalaci%C3%B3n)
 * Registro de cada integrantes en la organización
