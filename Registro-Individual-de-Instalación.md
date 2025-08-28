@@ -1,4 +1,4 @@
-# **Integrantes**
+* **Integrantes**
 
 * 👨🏽‍💻**Carlos Balbastro** - [Developer] - https://github.com/CarlosEduardoBalbastro
 * 👨🏽‍💻**Dario Bosque** - [Developer] - https://github.com/dariodev18
