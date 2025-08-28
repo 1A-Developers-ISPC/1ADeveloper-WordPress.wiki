@@ -15,7 +15,7 @@
    > Los demás módulos (Perl, Tomcat, etc.) no son necesarios para WordPress.
 
 3. Finaliza la instalación y abre el **Panel de Control de XAMPP**.  
-   ![Panel de XAMPP](https://phppot.com/wp-content/uploads/2013/04/xampp-control-panel.jpg )
+   ![Panel de XAMPP](https://phppot.com/wp-content/uploads/2013/04/xampp-control-panel.jpg)
 
 ---
 
