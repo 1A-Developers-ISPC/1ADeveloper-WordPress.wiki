@@ -11,13 +11,13 @@ Somos una Startup que ofrece servicios de diseño web para todo tipo de emprendi
 ## 📚 Secciones de la Wiki
 
 [📄 Documentación del Proyecto](https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/wiki/Documentaci%C3%B3n-del-Proyecto)
-* Explicación de nuestro proyecto en doc.
+* Fundamentos conceptuales y metodológicos de nuestro proyecto.
 
 [🧱 Estructura del Proyecto](https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/wiki/Estructura-del-Sitio-Web)
-* Explicación de la estructura del sitio
+* Estructura general del sitio a desarrollar.
 
 [💻 Instalación y Uso](https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/wiki/Instrucciones-de-Instalaci%C3%B3n-y-Uso.)
-* Instrucciones en paso para su instalación y su uso
+* Instrucciones para la instalación y uso de las tecnologías empleadas para el desarrollo del proyecto.
 
 [✍🏼 Registro Individual](https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/wiki/Registro-Individual-de-Instalaci%C3%B3n)
-* Registro de cada integrantes en la organización
+* Registro de instalación y configuración del entorno de cada integrantes en la organización.
