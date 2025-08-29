@@ -8,6 +8,6 @@
 
 ## 👨🏽‍💻 [Maximino Moyano]()
 
-## 👩🏽‍💻 [Kiara Fernandez]()
+## 👩🏽‍💻 [Kiara Fernandez](https://drive.google.com/drive/folders/10uDACd8udZHuYi0usd9DJxKe0pgukIGY?usp=sharing)
 
 ## 👩🏽‍💻 [Tiago Javier Nievas]()
