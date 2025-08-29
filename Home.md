@@ -1,6 +1,8 @@
+<br>
 <div align="center">
-<img src="https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/blob/feature/creacion-readme/logo-1A-Dev/logo-color-1A-Dev.png" width="300px" height="300px">
-</div> <br>
+<img src="https://github.com/1A-Developers-ISPC/1ADeveloper-WordPress/blob/feature/creacion-readme/logo-1A-Dev/logo-color-1A-Dev.png" width="300px">
+</div>
+<br>
 
 <h1 align="center"> Bienvenidos a la web de 1ADevelopers </h1>
 Un sitio web tipo profesional creado con la utilización de WordPress!
