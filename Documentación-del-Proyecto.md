@@ -1,1 +1,1 @@
-link del proyecto ABP (https://docs.google.com/document/d/1SBgcoTK1bMGxV8l_5duLm9hiZWj6pl9POyLF1uhLl0A/edit?tab=t.0)
+Para ingresar al Proyecto ABP - SGC realizar clic 👉🏼 [aqui](https://docs.google.com/document/d/1SBgcoTK1bMGxV8l_5duLm9hiZWj6pl9POyLF1uhLl0A/edit?tab=t.0)
