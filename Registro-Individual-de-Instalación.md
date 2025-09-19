@@ -6,7 +6,7 @@
 
 ## 👨🏽‍💻 [Eric Heredia](https://docs.google.com/document/d/1Wl8UgEey0BUzCYplClskDWzmWRdac3T2nTB4zWC-fKY/edit?usp=sharing)
 
-## 👨🏽‍💻 [Maximino Moyano](https://drive.google.com/drive/folders/1iAeWqRjxk7mNiDbCKnRSbmpG6EneMM09?hl=es_419)
+## 👨🏽‍💻 [Maximino Moyano](https://drive.google.com/drive/folders/1iAeWqRjxk7mNiDbCKnRSbmpG6EneMM09?usp=sharing)
 
 ## 👩🏽‍💻 [Kiara Fernandez](https://drive.google.com/drive/folders/10uDACd8udZHuYi0usd9DJxKe0pgukIGY?usp=sharing)
 
